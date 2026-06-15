@@ -32,6 +32,7 @@ I am a senior software architect with over 15 years of experience designing and 
   <img src="https://img.shields.io/badge/Prompt%20Engineering-6929C4?style=flat-square" />
   <img src="https://img.shields.io/badge/Agentic%20Engineering-491D8B?style=flat-square" />
   <img src="https://img.shields.io/badge/Multi--Agent%20Systems-7D3AC1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hexagonal%20Architecture-1D3557?style=flat-square" />
   <img src="https://img.shields.io/badge/OpenAPI%203.0%20%2F%20Swagger-85EA2D?style=flat-square&logoColor=black" />
   <img src="https://img.shields.io/badge/Team%20Leadership-DA1E28?style=flat-square" />
   <img src="https://img.shields.io/badge/Architecture%20Mentoring-FF832B?style=flat-square" />
@@ -116,6 +117,7 @@ I design and build agentic systems that automate complex software engineering wo
 
 | Period | Role | Organization |
 |---|---|---|
+| Jun 2026 – Present | Microservices Architect | Scotiabank — *International Transfers & LMT (Personal Loan Restructuring): Hexagonal Architecture · Spring Boot · Java · Kafka · GCP/Kubernetes · Leading 2 dev cells + 1 testing cell* |
 | 2026 – Present | Application Architect | Banamex — *NEO: SPA modernization with Angular + Micro-Frontends + NGINX* |
 | Dec 2025 – Feb 2026 | Application Architect – Fullstack | Banorte — *Maya: Watson Assistant microservices + CLI tooling (ICA Dev Tools)* |
 | Feb 2026 | Real-Time Data Architect | IBM Internal Challenge — *Apache Flink pipeline, 300K+ tx/s, Kafka + Pinot + MongoDB* |
@@ -136,6 +138,20 @@ I design and build agentic systems that automate complex software engineering wo
 ---
 
 ## Highlight Projects
+
+### Scotiabank — International Transfers & LMT (Personal Loan Restructuring)
+> **Spring Boot · Java · Apache Kafka · Kubernetes · GCP · OpenAPI 3.0 · Hexagonal Architecture**
+
+*(Jun 2026 – Present)*
+
+Leading **2 development cells and 1 testing cell** in the parallel delivery of microservices for two strategic banking projects:
+
+- **International Transfers** — cross-border transaction processing services, enabling international payment flows within Scotiabank's corporate banking ecosystem
+- **LMT (Loan Management & Terms)** — personal loan restructuring and management services, covering renegotiation flows and term adjustments for retail banking clients
+
+Applying **hexagonal architecture** (ports & adapters) to enforce clean separation between domain, application, and infrastructure layers — ensuring high testability, maintainability, and scalability across both workstreams.
+
+---
 
 ### Real-Time Transaction Pipeline
 > **Apache Flink · Apache Kafka · Apache Pinot · MongoDB**
